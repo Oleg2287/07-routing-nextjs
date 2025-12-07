@@ -14,7 +14,7 @@ export default async function Header() {
             <Link href="/">Home</Link>
           </li>
           <li>
-            <TagsMenu />
+           <Link href="/notes/filter/All">Notes</Link>
           </li>
         </ul>
       </nav>
