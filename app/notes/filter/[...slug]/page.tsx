@@ -14,7 +14,7 @@ const Notes = async ({ params }: NotesProps) => {
   const queryClient = new QueryClient();
 
   const { slug } = await params;
-  const tag = slug[0] === "All" ? undefined : slug[0];
+  const tag = slug[0] === "all" ? undefined : slug[0];
 
   const searchWord = "";
   const page = 1;
